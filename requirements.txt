@@ -1,0 +1,6 @@
+# noise suite and item builder (scripts/, tests/)
+pandas>=2.0
+pyarrow>=14
+pytest>=7
+# the notebooks install their own dependencies on Colab (transformers, accelerate, torch,
+# scipy, statsmodels, matplotlib); see notebooks/README.md
