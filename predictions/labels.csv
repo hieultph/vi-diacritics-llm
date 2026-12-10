@@ -1,0 +1,21 @@
+task,number,letter,label
+vsfc,0,A,negative
+vsfc,1,B,neutral
+vsfc,2,C,positive
+vsmec,0,A,enjoyment
+vsmec,1,B,sadness
+vsmec,2,C,anger
+vsmec,3,D,fear
+vsmec,4,E,disgust
+vsmec,5,F,surprise
+vsmec,6,G,other
+vihsd,0,A,clean (no bad language)
+vihsd,1,B,offensive (vulgar but not aimed at anyone)
+vihsd,2,C,hate (attacks or insults a person or a group)
+xnli,0,A,entailment (the hypothesis is definitely true)
+xnli,1,B,neutral (cannot be determined)
+xnli,2,C,contradiction (the hypothesis is definitely false)
+vimmrc,0,A,option A
+vimmrc,1,B,option B
+vimmrc,2,C,option C
+vimmrc,3,D,option D

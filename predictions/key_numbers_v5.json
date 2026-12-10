@@ -1,0 +1,94 @@
+{
+ "restoration_quality": {
+  "vsfc": {
+   "words correct": 0.9247,
+   "accented words correct": 0.9093,
+   "items without error": 0.4333
+  },
+  "vsmec": {
+   "words correct": 0.762,
+   "accented words correct": 0.7353,
+   "items without error": 0.1265
+  },
+  "vihsd": {
+   "words correct": 0.7513,
+   "accented words correct": 0.7178,
+   "items without error": 0.08222
+  },
+  "xnli": {
+   "words correct": 0.9197,
+   "accented words correct": 0.9095,
+   "items without error": 0.1244
+  },
+  "vimmrc": {
+   "words correct": 0.8117,
+   "accented words correct": 0.7961,
+   "items without error": 0.0
+  }
+ },
+ "restoration_effect": {
+  "vsfc": {
+   "models": 16,
+   "nd_strip": 0.6723,
+   "nd_strip_lo": 0.6107,
+   "nd_strip_hi": 0.7367,
+   "nd_restored": 0.1203,
+   "nd_restored_lo": 0.07892,
+   "nd_restored_hi": 0.1626,
+   "recovery": 0.7673,
+   "recovery_lo": 0.6816,
+   "recovery_hi": 0.8539
+  },
+  "vsmec": {
+   "models": 16,
+   "nd_strip": 0.656,
+   "nd_strip_lo": 0.5473,
+   "nd_strip_hi": 0.7613,
+   "nd_restored": 0.228,
+   "nd_restored_lo": 0.1387,
+   "nd_restored_hi": 0.317,
+   "recovery": 0.6433,
+   "recovery_lo": 0.495,
+   "recovery_hi": 0.7782
+  },
+  "vihsd": {
+   "models": 11,
+   "nd_strip": 0.5337,
+   "nd_strip_lo": 0.4382,
+   "nd_strip_hi": 0.6323,
+   "nd_restored": 0.2396,
+   "nd_restored_lo": 0.1493,
+   "nd_restored_hi": 0.322,
+   "recovery": 0.5165,
+   "recovery_lo": 0.3202,
+   "recovery_hi": 0.6624
+  },
+  "xnli": {
+   "models": 15,
+   "nd_strip": 0.5553,
+   "nd_strip_lo": 0.4533,
+   "nd_strip_hi": 0.6389,
+   "nd_restored": 0.09607,
+   "nd_restored_lo": 0.01489,
+   "nd_restored_hi": 0.1579,
+   "recovery": 0.7311,
+   "recovery_lo": 0.6191,
+   "recovery_hi": 0.8666
+  },
+  "vimmrc": {
+   "models": 16,
+   "nd_strip": 0.4084,
+   "nd_strip_lo": 0.3551,
+   "nd_strip_hi": 0.4556,
+   "nd_restored": 0.1532,
+   "nd_restored_lo": 0.1055,
+   "nd_restored_hi": 0.2027,
+   "recovery": 0.5457,
+   "recovery_lo": 0.3979,
+   "recovery_hi": 0.6691
+  }
+ },
+ "seed_spread_max": 0.1208,
+ "seed_spread_mean": 0.04773,
+ "monotone_seed_avg": 0.973
+}

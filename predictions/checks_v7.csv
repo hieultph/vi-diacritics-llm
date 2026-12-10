@@ -1,0 +1,17 @@
+check,ok,detail
+v4 summary has the strip condition and the validity flag,True,
+size slope reproduces v6 (≤ 8B (v4)),True,"v6 -0.0897, here -0.0897"
+size slope reproduces v6 (with 14B),True,"v6 -0.0860, here -0.0860"
+per-condition calibration computed for every valid pair with a prediction file,True,74
+main strip accuracy matches v4's summary,True,
+B3 covers the models of v6's natural table,True,14 of 14
+v4's Δ broken coefficient is reproduced,True,
+labels found for every natural comment,True,270 of 270
+the v6 set is the ≥ 20% subset,True,
+annotated sample found,True,/content/drive/MyDrive/llm-research/1A-pilot-v7-cpu/data/natural_sample_100_annotated.csv
+annotated sample has the needed columns,True,[]
+suggested labels are clean / offensive / hate,True,[]
+manual only adds diacritics (stripping it gives back the comment),True,
+restorer and manual have the same words,True,
+every sampled comment of v6's 226 is found among v6's natural items,True,85 of 85
+C2 re-scores every model of B3,True,14 of 14

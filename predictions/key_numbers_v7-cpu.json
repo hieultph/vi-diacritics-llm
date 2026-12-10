@@ -1,0 +1,405 @@
+{
+ "b1": [
+  {
+   "spec": "\u2264 8B (v4 models)",
+   "term": "log2size",
+   "coef": -0.08971566511989301,
+   "lo (t)": -0.11334964797508645,
+   "hi (t)": -0.06608168226469957,
+   "p (normal, as published)": 5.913865995990421e-16,
+   "p (t, G-1)": 7.488242569753493e-07,
+   "p (wild cluster bootstrap)": 0.0033003300330033004,
+   "clusters": 16,
+   "pairs": 74
+  },
+  {
+   "spec": "all, with 14B",
+   "term": "log2size",
+   "coef": -0.08597452007901085,
+   "lo (t)": -0.10437393008239945,
+   "hi (t)": -0.06757511007562225,
+   "p (normal, as published)": 9.519631611380038e-23,
+   "p (t, G-1)": 1.1859176396575347e-08,
+   "p (wild cluster bootstrap)": 0.0009000900090009,
+   "clusters": 19,
+   "pairs": 89
+  },
+  {
+   "spec": "with 14B, without Phi-3.5 and phi-4",
+   "term": "log2size",
+   "coef": -0.08578291490942302,
+   "lo (t)": -0.1041720643523397,
+   "hi (t)": -0.06739376546650636,
+   "p (normal, as published)": 4.6430362725643606e-23,
+   "p (t, G-1)": 3.207322733130764e-08,
+   "p (wild cluster bootstrap)": 0.0006000600060006001,
+   "clusters": 17,
+   "pairs": 80
+  },
+  {
+   "spec": "families with \u2265 3 sizes only",
+   "term": "log2size",
+   "coef": -0.09284557558885993,
+   "lo (t)": -0.11524643215043623,
+   "hi (t)": -0.07044471902728364,
+   "p (normal, as published)": 2.5818653246653537e-20,
+   "p (t, G-1)": 3.2799754318899045e-06,
+   "p (wild cluster bootstrap)": 0.0027002700270027003,
+   "clusters": 11,
+   "pairs": 52
+  },
+  {
+   "spec": "adapted vs general, \u2264 8B (F2)",
+   "term": "vi",
+   "coef": 0.1589095245931317,
+   "lo (t)": -0.038458439999272925,
+   "hi (t)": 0.35627748918553637,
+   "p (normal, as published)": 0.0861395968819047,
+   "p (t, G-1)": 0.10671362760013008,
+   "p (wild cluster bootstrap)": 0.1637163716371637,
+   "clusters": 16,
+   "pairs": 74
+  },
+  {
+   "spec": "adapted vs general, with 14B",
+   "term": "vi",
+   "coef": 0.16912540238289323,
+   "lo (t)": -0.028291173695124183,
+   "hi (t)": 0.36654197846091063,
+   "p (normal, as published)": 0.07188507773888356,
+   "p (t, G-1)": 0.08866960461562431,
+   "p (wild cluster bootstrap)": 0.14461446144614462,
+   "clusters": 19,
+   "pairs": 89
+  }
+ ],
+ "b2": {
+  "by_task": {
+   "vsfc": {
+    "nd_strip": 0.6723,
+    "nd_strip_percond": 0.6279,
+    "recovery_percond": 0.0561,
+    "recovery_restored": 0.7673,
+    "top_share_strip": 0.6149,
+    "top_share_strip_percond": 0.5243
+   },
+   "vsmec": {
+    "nd_strip": 0.656,
+    "nd_strip_percond": 0.6329,
+    "recovery_percond": 0.0277,
+    "recovery_restored": 0.6433,
+    "top_share_strip": 0.3959,
+    "top_share_strip_percond": 0.2918
+   },
+   "vihsd": {
+    "nd_strip": 0.5337,
+    "nd_strip_percond": 0.4761,
+    "recovery_percond": 0.0864,
+    "recovery_restored": 0.5165,
+    "top_share_strip": 0.6127,
+    "top_share_strip_percond": 0.5255
+   },
+   "xnli": {
+    "nd_strip": 0.5553,
+    "nd_strip_percond": 0.5023,
+    "recovery_percond": 0.1331,
+    "recovery_restored": 0.7311,
+    "top_share_strip": 0.6834,
+    "top_share_strip_percond": 0.56
+   },
+   "vimmrc": {
+    "nd_strip": 0.4084,
+    "nd_strip_percond": 0.3622,
+    "recovery_percond": 0.0831,
+    "recovery_restored": 0.5457,
+    "top_share_strip": 0.3906,
+    "top_share_strip_percond": 0.3125
+   },
+   "mean (pairs)": {
+    "nd_strip": 0.5674,
+    "nd_strip_percond": 0.5235,
+    "recovery_percond": 0.0743,
+    "recovery_restored": 0.6457,
+    "top_share_strip": 0.5326,
+    "top_share_strip_percond": 0.4357
+   }
+  },
+  "collapse": {
+   "pairs": 74,
+   "collapsed (top share > 0.6), main": 27,
+   "collapsed (top share > 0.6), per-condition prior": 14
+  },
+  "recovery_percond_mean": 0.07431987670430161,
+  "recovery_percond_ci_pairs": [
+   0.04701935749751821,
+   0.10409079963027656
+  ]
+ },
+ "b3": {
+  "means": {
+   "natural": 0.45077998679146447,
+   "natural, restored": 0.46215185261096314,
+   "accented, clean": 0.5633333333333334,
+   "accented, strip": 0.4504761904761905
+  },
+  "position_median": 0.11932089909134345,
+  "models": 14
+ },
+ "b4": {
+  "pairs": 15,
+  "below_clean": 14,
+  "mean_diff_by_model": {
+   "Qwen2.5-14B": -0.09035714285714287,
+   "Qwen3-14B": -0.05430839002267572,
+   "phi-4": -0.06926303854875285
+  }
+ },
+ "b6": {
+  "fewer_groups": {
+   "tok1": "Phi-3.5",
+   "tok3": "Mistral"
+  },
+  "mechanism": [
+   {
+    "sample / spec": "all valid models (v4)",
+    "term": "d_nll",
+    "pp_per_SD": 1.7775281512720478,
+    "lo": 0.9515678830846996,
+    "hi": 2.603488419459396,
+    "p": 2.4649106285486655e-05,
+    "rows": 91041.0
+   },
+   {
+    "sample / spec": "all valid models (v4)",
+    "term": "d_tok",
+    "pp_per_SD": 2.5897800036249254,
+    "lo": 1.158019953167385,
+    "hi": 4.0215400540824655,
+    "p": 0.0003923154921168375,
+    "rows": 91041.0
+   },
+   {
+    "sample / spec": "all valid models (v4)",
+    "term": "d_broken",
+    "pp_per_SD": -3.899711821155358,
+    "lo": -5.62415509447503,
+    "hi": -2.1752685478356857,
+    "p": 9.32219349971662e-06,
+    "rows": 91041.0
+   },
+   {
+    "sample / spec": "without groups that split fewer syllables",
+    "term": "d_nll",
+    "pp_per_SD": 1.9438371923020865,
+    "lo": 1.0286922024783425,
+    "hi": 2.8589821821258306,
+    "p": 3.1393957951023216e-05,
+    "rows": 80687.0
+   },
+   {
+    "sample / spec": "without groups that split fewer syllables",
+    "term": "d_tok",
+    "pp_per_SD": 4.309094608569055,
+    "lo": 1.1382368348561724,
+    "hi": 7.479952382281938,
+    "p": 0.007732584766865351,
+    "rows": 80687.0
+   },
+   {
+    "sample / spec": "without groups that split fewer syllables",
+    "term": "d_broken",
+    "pp_per_SD": -6.265755890013216,
+    "lo": -9.307827467730636,
+    "hi": -3.223684312295797,
+    "p": 5.4153256837245246e-05,
+    "rows": 80687.0
+   },
+   {
+    "sample / spec": "without them, \u0394 broken alone",
+    "term": "d_broken",
+    "pp_per_SD": -2.3153598024703417,
+    "lo": -3.5172252373041326,
+    "hi": -1.1134943676365507,
+    "p": 0.0001594851795396783,
+    "rows": 80687.0
+   },
+   {
+    "sample / spec": "\u0394NLL per token instead of per syllable",
+    "term": "d_nll_tok",
+    "pp_per_SD": 0.8401769105834752,
+    "lo": 0.06181719708640773,
+    "hi": 1.6185366240805428,
+    "p": 0.03437679954712337,
+    "rows": 91041.0
+   },
+   {
+    "sample / spec": "\u0394NLL per token instead of per syllable",
+    "term": "d_tok",
+    "pp_per_SD": 2.896054787756969,
+    "lo": 1.4802642302378188,
+    "hi": 4.311845345276119,
+    "p": 6.092925034987335e-05,
+    "rows": 91041.0
+   },
+   {
+    "sample / spec": "\u0394NLL per token instead of per syllable",
+    "term": "d_broken",
+    "pp_per_SD": -3.7124995620752803,
+    "lo": -5.497173644632473,
+    "hi": -1.927825479518088,
+    "p": 4.559311494861074e-05,
+    "rows": 91041.0
+   },
+   {
+    "sample / spec": "same tokenizer, \u0394NLL per syllable (v4)",
+    "term": "d_nll",
+    "pp_per_SD": 3.530230027467787,
+    "lo": 2.363297951558457,
+    "hi": 4.697162103377117,
+    "p": 3.041758662908188e-09,
+    "rows": 50066.0
+   },
+   {
+    "sample / spec": "same tokenizer, \u0394NLL per token",
+    "term": "d_nll_tok",
+    "pp_per_SD": 3.6908215015753414,
+    "lo": 2.48222811382642,
+    "hi": 4.899414889324262,
+    "p": 2.1590002785600077e-09,
+    "rows": 50066.0
+   }
+  ],
+  "ambiguity_spec": [
+   {
+    "index": "amb_bits",
+    "pp_per_SD": 2.0076789893889764,
+    "lo": 1.0969518741701618,
+    "hi": 2.918406104607792,
+    "p": 1.5553511644707123e-05
+   },
+   {
+    "index": "d_nll",
+    "pp_per_SD": 3.0274263043499574,
+    "lo": 2.0292334898110918,
+    "hi": 4.025619118888823,
+    "p": 2.774896957830709e-09
+   },
+   {
+    "index": "d_tok",
+    "pp_per_SD": -1.4785672760704949,
+    "lo": -2.6606435439413865,
+    "hi": -0.2964910081996027,
+    "p": 0.0142235891379944
+   }
+  ]
+ },
+ "c": {
+  "pool": 270,
+  "sample": 100,
+  "by_class": {
+   "clean": 53,
+   "hate": 30,
+   "offensive": 17
+  },
+  "in_v6_set": 85
+ },
+ "c2": {
+  "restorer": {
+   "v6's 226, all": {
+    "comments": 85,
+    "words": 1085,
+    "wrong words": 277,
+    "word error": 0.2553,
+    "lo": 0.2204,
+    "hi": 0.2949,
+    "comments with \u2265 1 error": 0.8824
+   },
+   "v6's 226, without unsure": {
+    "comments": 64,
+    "words": 843,
+    "wrong words": 208,
+    "word error": 0.2467,
+    "lo": 0.2079,
+    "hi": 0.2966,
+    "comments with \u2265 1 error": 0.875
+   },
+   "all 100": {
+    "comments": 100,
+    "words": 1143,
+    "wrong words": 277,
+    "word error": 0.2423,
+    "lo": 0.209,
+    "hi": 0.2784,
+    "comments with \u2265 1 error": 0.75
+   }
+  },
+  "dispute": {
+   "clean": {
+    "reviewed": 40,
+    "disputed": 7,
+    "share disputed": 0.175,
+    "in v6's 226": 170,
+    "estimated disputed in 226": 29.75
+   },
+   "hate": {
+    "reviewed": 30,
+    "disputed": 1,
+    "share disputed": 0.0333,
+    "in v6's 226": 41,
+    "estimated disputed in 226": 1.3667
+   },
+   "offensive": {
+    "reviewed": 15,
+    "disputed": 10,
+    "share disputed": 0.6667,
+    "in v6's 226": 15,
+    "estimated disputed in 226": 10.0
+   }
+  },
+  "disputed_reviewed": 18,
+  "reviewed_in_226": 85,
+  "transitions": {
+   "clean\u2192hate": 6,
+   "clean\u2192offensive": 1,
+   "hate\u2192clean": 1,
+   "offensive\u2192clean": 2,
+   "offensive\u2192hate": 8
+  },
+  "b3_means": {
+   "(a) all, ViHSD labels": {
+    "natural": 0.4508,
+    "natural, restored": 0.4622,
+    "items": 226,
+    "natural position, median": 0.1193
+   },
+   "(b) all, disputed dropped": {
+    "natural": 0.4287,
+    "natural, restored": 0.4394,
+    "items": 208,
+    "natural position, median": -0.008
+   },
+   "(c) all, annotator labels": {
+    "natural": 0.4333,
+    "natural, restored": 0.4366,
+    "items": 226,
+    "natural position, median": 0.0248
+   },
+   "(d) reviewed, ViHSD labels": {
+    "natural": 0.4337,
+    "natural, restored": 0.4343,
+    "items": 85,
+    "natural position, median": -0.0577
+   },
+   "(e) reviewed, annotator labels": {
+    "natural": 0.4211,
+    "natural, restored": 0.4143,
+    "items": 85,
+    "natural position, median": -0.1398
+   }
+  },
+  "accented": {
+   "accented, clean": 0.5633,
+   "accented, strip": 0.4505
+  }
+ }
+}

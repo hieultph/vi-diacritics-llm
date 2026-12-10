@@ -1,0 +1,23 @@
+file,source,source_files,rows,columns,removed
+main_v4.csv.gz,1A-pilot-v4/preds/*__*.csv,80,205520.0,task model item_id label cond lp0 lp1 lp2 letter_mass pred_raw pred nll_free_text prefill lp3 nll_article nll_question nll_options nll_sentence lp4 lp5 lp6 nll_Sentence nll_premise nll_hypothesis,
+probe_v4.csv.gz,1A-pilot-v4/probe/*__*.csv,80,225.0,task model prefill median_mass dev_acc_raw chosen,prior
+freegen_v4.csv.gz,1A-pilot-v4/gen/*__*.csv,80,6400.0,task model item_id label cond parsed pred_raw,answer
+restored_seeds_v5.csv.gz,1A-pilot-v5/preds/*__*.csv,80,205520.0,task model item_id label cond lp0 lp1 lp2 letter_mass pred_raw pred nll_free_text prefill lp3 nll_article nll_question nll_options nll_sentence lp4 lp5 lp6 nll_Sentence nll_premise nll_hypothesis,
+prompts_v6.csv.gz,1A-pilot-v6/templates/*__*.csv,95,209190.0,task model item_id label cond lp0 lp1 lp2 letter_mass pred_raw pred prefill template dev_acc_raw lp3 lp4 lp5 lp6,prior
+main_14b_v6.csv.gz,1A-pilot-v6/big/preds/*__*.csv,15,44040.0,task model item_id label cond lp0 lp1 lp2 letter_mass pred_raw pred nll_free_text prefill lp3 nll_article nll_question nll_options nll_sentence lp4 lp5 lp6 nll_Sentence nll_premise nll_hypothesis,
+probe_14b_v6.csv.gz,1A-pilot-v6/big/probe/*__*.csv,15,45.0,task model prefill median_mass dev_acc_raw chosen,prior
+freegen_14b_v6.csv.gz,1A-pilot-v6/big/gen/*__*.csv,15,1200.0,task model item_id label cond parsed pred_raw,answer
+natural_v6.csv.gz,1A-pilot-v6/natural/*__*.csv,19,8588.0,task model item_id label cond lp0 lp1 lp2 letter_mass pred_raw pred prefill prior,
+validity_v4.csv,1A-pilot-v4/checks/validity.csv,1,80.0,model task family size prefill letter_mass gen_agree gen_parsed acc_clean acc_lo acc_hi valid excluded_because,
+validity_14b_v6.csv,1A-pilot-v6/checks/validity_big.csv,1,15.0,model task prefill letter_mass gen_agree acc_clean acc_lo acc_hi valid excluded_because,
+validity_prompts_v6.csv,1A-pilot-v6/checks/validity_templates.csv,1,380.0,model task template acc_clean acc_strip letter_mass nd valid,
+natural_items_v6.csv,1A-pilot-v6/data/natural_items.csv,1,452.0,task item_id label cond restored_share,text
+labels.csv,1A-pilot-v5/debug/labels.csv,1,20.0,task number letter label,
+checks_v4.csv,1A-pilot-v4/checks/checks.csv,1,38.0,check ok detail,
+checks_v5.csv,1A-pilot-v5/checks/checks.csv,1,50.0,check ok detail,
+checks_v6.csv,1A-pilot-v6/checks/checks.csv,1,57.0,check ok detail,
+checks_v7.csv,1A-pilot-v7-cpu/checks.csv,1,16.0,check ok detail,
+key_numbers_v4.json,1A-pilot-v4/key_numbers.json,1,,,
+key_numbers_v5.json,1A-pilot-v5/key_numbers.json,1,,,
+key_numbers_v6.json,1A-pilot-v6/key_numbers.json,1,,,
+key_numbers_v7-cpu.json,1A-pilot-v7-cpu/key_numbers.json,1,,,

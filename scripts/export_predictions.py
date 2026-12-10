@@ -19,6 +19,8 @@ import pandas as pd
 TEXT_COLS = {"text", "clean", "answer", "free_answer (v4 check)", "restored", "free_text", "sentence", "Sentence",
              "premise", "hypothesis", "article", "question", "options", "key"}
 MAX_LEN = 40   # any other string column longer than this is treated as text and removed
+KEEP = {"labels.csv": {"label"}}   # label names and check descriptions are ours, not dataset text
+KEEP.update({f"checks_{v}.csv": {"check", "detail"} for v in ("v4", "v5", "v6", "v7")})
 
 # (output name, source folder, glob) for per-item files
 TABLES = [
@@ -44,10 +46,10 @@ FILES = [
 JSONS = [(f"key_numbers_{v}.json", f"1A-pilot-{v}", "key_numbers.json") for v in ("v4", "v5", "v6", "v7-cpu")]
 
 
-def drop_text(df):
-    gone = [c for c in df.columns if c in TEXT_COLS]
+def drop_text(df, keep=()):
+    gone = [c for c in df.columns if c in TEXT_COLS and c not in keep]
     for c in df.columns:
-        if c not in gone and df[c].dtype == object and df[c].astype(str).str.len().max() > MAX_LEN:
+        if c not in gone and c not in keep and df[c].dtype == object and df[c].astype(str).str.len().max() > MAX_LEN:
             gone.append(c)
     return df.drop(columns=gone), gone
 
@@ -87,7 +89,7 @@ for name, folder, rel in FILES:
     if not os.path.exists(p):
         print(f"! {name}: missing {folder}/{rel}")
         continue
-    df, gone = drop_text(pd.read_csv(p, keep_default_na=False))
+    df, gone = drop_text(pd.read_csv(p, keep_default_na=False), KEEP.get(name, ()))
     df.to_csv(os.path.join(args.out, name), index=False)
     manifest.append({"file": name, "source": f"{folder}/{rel}", "source_files": 1, "rows": len(df),
                      "columns": " ".join(df.columns), "removed": " ".join(gone)})

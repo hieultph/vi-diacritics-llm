@@ -1,0 +1,51 @@
+check,ok,detail
+v4 results exist,True,/content/drive/MyDrive/llm-research/1A-pilot-v4
+vsfc: enough items per class,True,smallest class 59 < 30
+vsmec: enough items per class,True,smallest class 30 < 15
+vihsd: enough items per class,True,smallest class 165 < 30
+xnli: enough items per class,True,smallest class 830 < 30
+vimmrc: enough items per class,True,smallest class 48 < 20
+vsfc: dev and test share no text,True,
+vsfc: test sample is balanced,True,
+vsmec: dev and test share no text,True,
+vsmec: test sample is balanced,True,
+vihsd: dev and test share no text,True,
+vihsd: test sample is balanced,True,
+xnli: dev and test share no text,True,
+xnli: test sample is balanced,True,
+vimmrc: dev and test share no text,True,
+vimmrc: test sample is balanced,True,
+noise is deterministic,True,
+strip changes every test item,True,"{'vsfc': 1.0, 'vsmec': 1.0, 'vihsd': 1.0, 'xnli': 1.0, 'vimmrc': 1.0}"
+strip/partial change only diacritics,True,
+strip leaves no diacritic,True,
+partial50 strips ~50% of accented words,True,realized 0.500
+"test items, labels and noisy texts identical to v4",True,12845 vs 12845 rows
+extra seeds change only diacritics,True,
+extra seeds pick different words than v4's draw,True,share of items identical to seed 1: 0.06
+restoration keeps every word and line,True,
+restoration changes only diacritics,True,
+restoration accuracy plausible (≥ 85% of words; the model card reports 97%),False,mean 0.834
+Qwen2.5-1.5B: letters are single tokens and the longest prompt fits,True,1269/32768 tokens
+Qwen3-1.7B: letters are single tokens and the longest prompt fits,True,1252/40960 tokens
+SeaLLMs-v3-1.5B: letters are single tokens and the longest prompt fits,True,1259/131072 tokens
+bloomz-1b7: letters are single tokens and the longest prompt fits,True,1040/4096 tokens
+vinallama-2.7b: letters are single tokens and the longest prompt fits,True,1093/4096 tokens
+Qwen2.5-3B: letters are single tokens and the longest prompt fits,True,1269/32768 tokens
+bloomz-3b: letters are single tokens and the longest prompt fits,True,1040/2048 tokens
+Qwen3-4B: letters are single tokens and the longest prompt fits,True,1252/40960 tokens
+Phi-3.5-mini: letters are single tokens and the longest prompt fits,True,2431/131072 tokens
+Qwen2.5-7B: letters are single tokens and the longest prompt fits,True,1269/32768 tokens
+Qwen3-8B: letters are single tokens and the longest prompt fits,True,1252/40960 tokens
+SeaLLMs-v3-7B: letters are single tokens and the longest prompt fits,True,1259/131072 tokens
+vinallama-7b: letters are single tokens and the longest prompt fits,True,1093/4096 tokens
+bloomz-7b1: letters are single tokens and the longest prompt fits,True,1040/2048 tokens
+Mistral-7B: letters are single tokens and the longest prompt fits,True,2327/32768 tokens
+Llama-3.2-3B: letters are single tokens and the longest prompt fits,True,1184/131072 tokens
+every v4 model is available,True,missing []
+"every (model, task) run finished",True,
+all new prediction files complete and consistent,True,[]
+v4's answers reproduced on re-scored clean items (≥ 95%),True,"mean 0.989, worst 0.88"
+calibration prior matches v4's (max Δ < 0.02),True,max Δ 0.000
+"a debug file for every (model, task)",True,80 files
+debug files: every row has its text,True,
